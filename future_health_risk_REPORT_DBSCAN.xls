@@ -1,0 +1,5 @@
+DATE,STATION,AQI_Actual,AQI_Predicted,Predicted_RespiratoryCases,Cluster,is_high_risk
+2025-01-14,Koyambedu,197.0,137.1191429434028,19.6,1,True
+2025-01-16,Koyambedu,104.0,140.0658130014869,19.9,1,True
+2025-01-15,Manali,180.0,139.9173057245826,19.9,1,True
+2025-01-20,Manali,130.0,137.75874424871338,19.6,1,True
